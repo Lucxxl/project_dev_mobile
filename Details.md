@@ -1,6 +1,6 @@
-# 📱 Explication Détaillée du Projet Parking Angers
+📱 Explication Détaillée du Projet Parking Angers
 
-## 🎯 **But de l'Application**
+🎯 **But de l'Application**
 
 L'objectif est de créer une application mobile Flutter qui permet aux utilisateurs :
 - ✅ **Visualiser en temps réel** la disponibilité des parkings à Angers
@@ -12,7 +12,7 @@ C'est un projet en **binôme**, évalué sur la qualité du code, l'IHM et l'uti
 
 ---
 
-## 🛠️ **Technologies & APIs Utilisées**
+🛠️ **Technologies & APIs Utilisées**
 
 | Composant | Technologie | Justification |
 |-----------|-------------|---------------|
@@ -28,9 +28,9 @@ C'est un projet en **binôme**, évalué sur la qualité du code, l'IHM et l'uti
 
 ---
 
-## 📚 **Notions de Cours Mobilisées**
+📚 **Notions de Cours Mobilisées**
 
-### 1. **Programmation Asynchrone [source id="2"]**
+1. **Programmation Asynchrone [source id="2"]**
 Les concepts fondamentaux que tu dois maîtriser pour l'oral :
 
 | Concept | Rôle dans ton projet | Référence cours |
@@ -44,7 +44,7 @@ Les concepts fondamentaux que tu dois maîtriser pour l'oral :
 
 ---
 
-### 2. **Widgets & Layouts [source id="3"]**
+2. **Widgets & Layouts [source id="3"]**
 Pour structurer l'interface des cartes parking :
 
 | Widget | Usage dans ton projet | Référence cours |
@@ -58,7 +58,7 @@ Pour structurer l'interface des cartes parking :
 
 ---
 
-### 3. **Navigation & Interaction [source id="7"][8]**
+3. **Navigation & Interaction [source id="7"][8]**
 Pour la navigation entre pages :
 
 | Concept | Usage dans ton projet | Référence cours |
@@ -69,7 +69,7 @@ Pour la navigation entre pages :
 
 ---
 
-### 4. **Permissions & Sécurité [source id="1"]**
+4. **Permissions & Sécurité [source id="1"]**
 Dans `AndroidManifest.xml` :
 
 ```xml
@@ -83,7 +83,7 @@ Dans `AndroidManifest.xml` :
 
 ---
 
-### 5. **Qualité du Code & Documentation [source id="1"]**
+5. **Qualité du Code & Documentation [source id="1"]**
 Critères d'évaluation :
 
 | Critère | Ce que le prof vérifie | Tes explications à préparer |
@@ -96,7 +96,7 @@ Critères d'évaluation :
 
 ---
 
-## 🗺️ **Architecture Technique (Diagramme Mental)**
+🗺️ **Architecture Technique (Diagramme Mental)**
 
 ```
 ┌───────────────────────────────────────────────────────────┐
@@ -131,7 +131,7 @@ Critères d'évaluation :
 
 ---
 
-## 💬 **Questions d'Oral - Préparations**
+💬 **Questions d'Oral - Préparations**
 
 | Question du Prof | Élément à expliquer | Réponse clé |
 |------------------|-------------------|-------------|
@@ -143,7 +143,7 @@ Critères d'évaluation :
 
 ---
 
-## 📋 **Structure de Projet à Présenter**
+📋 **Structure de Projet à Présenter**
 
 | Dossier | Contenu | Notion associée |
 |---------|---------|-----------------|
@@ -157,7 +157,7 @@ Critères d'évaluation :
 
 ---
 
-## 🎓 **En Résumé pour Ton Oral**
+🎓 **En Résumé pour Ton Oral**
 
 1. **Tu comprends l'asynchrone** (Future, async/await) [2]
 2. **Tu maîtrises les widgets** (Row, Column, Expanded, Flexible) [3][5]
