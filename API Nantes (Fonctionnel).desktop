@@ -1,0 +1,5 @@
+[Desktop Entry]
+Icon=text-html
+Name=API Nantes (Fonctionnel)
+Type=Link
+URL[$e]=https://data.nantesmetropole.fr/explore/?disjunctive.diffuseur&disjunctive.theme&disjunctive.features&disjunctive.publisher&disjunctive.gestionnaire&disjunctive.keyword&disjunctive.license&source=shared&sort=explore.popularity_score&geonav=world%2Fworld_fr%2Ffr_40_52%2Ffr_60_44%2Ffr_70_244400404&geonav-asc&q=parking+temps
