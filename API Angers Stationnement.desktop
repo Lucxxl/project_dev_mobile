@@ -1,5 +1,0 @@
-[Desktop Entry]
-Icon=text-html
-Name=API Angers Stationnement
-Type=Link
-URL[$e]=https://data.angers.fr/explore/?refine.theme=Stationnement&disjunctive.keyword&disjunctive.modified&sort=modified
