@@ -5,7 +5,7 @@
 L'objectif est de créer une application mobile Flutter qui permet aux utilisateurs :
 - ✅ **Visualiser sur une carte interactive** les 27 parkings publics de Nantes en temps réel (Open Data Nantes Métropole)
 - ✅ **Connaître la disponibilité réelle** : places libres, taux d'occupation, statut officiel (ouvert, fermé, abonnés uniquement, compteur hors service)
-- ✅ **Se localiser** en un geste (FAB « Me localiser ») et ouvrir la fiche détaillée de chaque parking
+- ✅ **Se localiser** en un geste (Bouton « Me localiser ») et ouvrir la fiche détaillée de chaque parking
 - ✅ **Fonctionner hors-ligne** grâce au cache local SQLite (architecture *cache-first*, données datées à l'écran)
 - ✅ **Ne jamais mentir** : un compteur muet affiche « ? » et non un faux « 0 places » ; une information que le flux ne publie pas (tarif, PMR…) n'est pas modélisée du tout
 
